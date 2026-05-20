@@ -1,0 +1,12 @@
+.venv/
+.venv_py/
+data/raw/
+data/source/
+data/bronze/
+data/silver/
+data/gold/
+*.csv
+*.parquet
+logs/
+__pycache__/
+*.pyc
